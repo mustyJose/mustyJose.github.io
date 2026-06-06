@@ -215,13 +215,57 @@ footer{text-align:center;padding:2rem 4rem;border-top:1px solid var(--border);co
 footer span{color:var(--lime)}
 
 @media(max-width:768px){
-  nav{padding:1.2rem 1.5rem}
+  /* NAV */
+  nav{padding:1rem 1.2rem}
   .nav-links{display:none}
-  .page{padding:7rem 1.5rem 3rem}
-  .about-grid,.ai-grid{grid-template-columns:1fr;gap:2.5rem}
-  .skills-grid,.ai-tools-grid{grid-template-columns:1fr 1fr}
-  .projects-grid{grid-template-columns:1fr}
-  .ai-cta-strip{flex-direction:column;text-align:center}
+  .nav-cta{font-size:.75rem;padding:.45rem 1rem}
+
+  /* SECTIONS */
+  .page{padding:6rem 1.2rem 3rem;min-height:auto}
+  .section-title{font-size:2rem;margin-bottom:1.5rem}
+
+  /* HOME */
+  #home{padding-top:7rem}
+  .home-title{font-size:2.8rem}
+  .home-sub{font-size:.95rem}
+  .home-actions{flex-direction:column;gap:.8rem}
+  .home-actions a{text-align:center;justify-content:center}
+  .home-stats{gap:1.5rem;margin-top:3rem}
+  .stat-num{font-size:2rem}
+
+  /* ABOUT */
+  .about-grid{grid-template-columns:1fr;gap:3rem}
+  .about-img-box{aspect-ratio:3/2}
+  .about-avatar{font-size:5rem}
+  .about-badge{bottom:-15px;right:10px;padding:.7rem 1rem}
+  .about-badge strong{font-size:1.5rem}
+
+  /* SKILLS */
+  .skills-grid{grid-template-columns:1fr;gap:1rem}
+
+  /* PROJECTS */
+  .projects-grid{grid-template-columns:1fr;gap:1.5rem}
+  .project-img{height:160px}
+  .project-img-icon{font-size:3.5rem}
+  .project-body{padding:1.2rem 1.4rem}
+  .project-name{font-size:1.2rem}
+
+  /* AI */
+  .ai-grid{grid-template-columns:1fr;gap:2rem}
+  .ai-tools-grid{grid-template-columns:1fr 1fr;gap:.8rem}
+  .ai-cta-strip{flex-direction:column;text-align:center;padding:2rem 1.5rem}
+  .ai-cta-text h3{font-size:1.4rem}
+  .ai-tools-heading{font-size:1.4rem}
+
+  /* CONTACT */
+  .contact-big{font-size:2.5rem}
+  .contact-options{flex-direction:column;align-items:center}
+  .contact-btn{width:100%;max-width:280px;justify-content:center}
+
+  /* GENERAL */
+  .about-pills{gap:.4rem}
+  .pill{font-size:.75rem;padding:.35rem .8rem}
+  .btn-primary,.btn-outline{width:100%;justify-content:center}
 }
 </style>
 </head>
